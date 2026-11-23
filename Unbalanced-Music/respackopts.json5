@@ -1,0 +1,13 @@
+{
+    id: "unbalancedMusic",
+    version: 13,
+    capabilities: ["FileFilter"],
+    conf: {
+        weight: [
+            "2",
+            "3",
+            "4",
+            "5"
+        ]
+    }
+}

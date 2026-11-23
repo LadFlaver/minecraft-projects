@@ -5,17 +5,20 @@
       {
         "name": "music/game/a_familiar_room",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/below_and_above",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/broken_clocks",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/clark",
@@ -25,7 +28,8 @@
       {
         "name": "music/game/comforting_memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -40,22 +44,26 @@
       {
         "name": "music/game/ebb",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/featherfall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/fireflies",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/floating_dream",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -65,7 +73,8 @@
       {
         "name": "music/game/home",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/key",
@@ -75,17 +84,20 @@
       {
         "name": "music/game/komorebi",
         "stream": true,
-        "volume": 0.8
+        "volume": 0.8,
+        "weight": 1
       },
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/lilypad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -95,7 +107,8 @@
       {
         "name": "music/game/memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/mice_on_venus",
@@ -110,17 +123,20 @@
       {
         "name": "music/game/nightly",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/one_more_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/os_piano",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/oxygene",
@@ -135,7 +151,8 @@
       {
         "name": "music/game/shores",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -150,7 +167,8 @@
       {
         "name": "music/game/watcher",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/wet_hands",
@@ -160,7 +178,8 @@
       {
         "name": "music/game/yakusoku",
         "stream": true,
-        "volume": 0.8
+        "volume": 0.8,
+        "weight": 1
       }
     ]
   },
@@ -206,7 +225,8 @@
       {
         "name": "music/game/nether/soulsand_valley/so_below",
         "stream": true,
-        "volume": 0.5
+        "volume": 0.5,
+        "weight": 1
       },
       {
         "name": "music/game/nether/warmth",
@@ -231,7 +251,8 @@
       {
         "name": "music/game/nether/crimson_forest/chrysopoeia",
         "stream": true,
-        "volume": 0.5
+        "volume": 0.5,
+        "weight": 1
       },
       {
         "name": "music/game/nether/dead_voxel",
@@ -266,7 +287,8 @@
       {
         "name": "music/game/nether/nether_wastes/rubedo",
         "stream": true,
-        "volume": 0.5
+        "volume": 0.5,
+        "weight": 1
       },
       {
         "name": "music/game/nether/warmth",
@@ -296,7 +318,8 @@
       {
         "name": "music/game/nether/soulsand_valley/so_below",
         "stream": true,
-        "volume": 0.5
+        "volume": 0.5,
+        "weight": 1
       },
       {
         "name": "music/game/nether/warmth",
@@ -311,7 +334,8 @@
       {
         "name": "music/game/crescent_dunes",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -326,12 +350,14 @@
       {
         "name": "music/game/echo_in_the_wind",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/featherfall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -351,7 +377,8 @@
       {
         "name": "music/game/memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/mice_on_venus",
@@ -361,7 +388,8 @@
       {
         "name": "music/game/one_more_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/oxygene",
@@ -386,7 +414,8 @@
       {
         "name": "music/game/bromeliad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -406,7 +435,8 @@
       {
         "name": "music/game/home",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/key",
@@ -416,7 +446,8 @@
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -451,12 +482,14 @@
       {
         "name": "music/game/below_and_above",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/bromeliad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/clark",
@@ -466,27 +499,32 @@
       {
         "name": "music/game/echo_in_the_wind",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/featherfall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/home",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/minecraft",
@@ -496,7 +534,8 @@
       {
         "name": "music/game/nightly",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/sweden",
@@ -511,7 +550,8 @@
       {
         "name": "music/game/crescent_dunes",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -521,7 +561,8 @@
       {
         "name": "music/game/fireflies",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -541,12 +582,14 @@
       {
         "name": "music/game/memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/one_more_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/oxygene",
@@ -565,7 +608,8 @@
     "sounds": [
       {
         "name": "music/game/an_ordinary_day",
-        "stream": true
+        "stream": true,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -575,27 +619,32 @@
       {
         "name": "music/game/deeper",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/ebb",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/eld_unknown",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/endless",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/infinite_amethyst",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/key",
@@ -604,7 +653,8 @@
       },
       {
         "name": "music/game/nightly",
-        "stream": true
+        "stream": true,
+        "weight": 1
       },
       {
         "name": "music/game/oxygene",
@@ -614,12 +664,14 @@
       {
         "name": "music/game/pokopoko",
         "stream": true,
-        "volume": 0.8
+        "volume": 0.8,
+        "weight": 1
       },
       {
         "name": "music/game/shores",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -629,7 +681,8 @@
       {
         "name": "music/game/wending",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       }
     ]
   },
@@ -639,7 +692,8 @@
       {
         "name": "music/game/bromeliad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -649,12 +703,14 @@
       {
         "name": "music/game/echo_in_the_wind",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/featherfall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -669,7 +725,8 @@
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -679,7 +736,8 @@
       {
         "name": "music/game/memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/oxygene",
@@ -689,7 +747,8 @@
       {
         "name": "music/game/shores",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -704,12 +763,14 @@
       {
         "name": "music/game/broken_clocks",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/bromeliad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/clark",
@@ -719,7 +780,8 @@
       {
         "name": "music/game/comforting_memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -734,7 +796,8 @@
       {
         "name": "music/game/floating_dream",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -749,7 +812,8 @@
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -759,7 +823,8 @@
       {
         "name": "music/game/memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/mice_on_venus",
@@ -774,7 +839,8 @@
       {
         "name": "music/game/one_more_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/oxygene",
@@ -784,7 +850,8 @@
       {
         "name": "music/game/shores",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -794,17 +861,20 @@
       {
         "name": "music/game/swamp/aerie",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/swamp/firebugs",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/swamp/labyrinthine",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/sweden",
@@ -834,7 +904,8 @@
       {
         "name": "music/game/ebb",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -844,12 +915,14 @@
       {
         "name": "music/game/home",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/lilypad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -864,12 +937,14 @@
       {
         "name": "music/game/nightly",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/stand_tall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -894,22 +969,26 @@
       {
         "name": "music/game/comforting_memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/eld_unknown",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/endless",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/infinite_amethyst",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/key",
@@ -919,7 +998,8 @@
       {
         "name": "music/game/lilypad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/mice_on_venus",
@@ -939,12 +1019,14 @@
       {
         "name": "music/game/pokopoko",
         "stream": true,
-        "volume": 0.8
+        "volume": 0.8,
+        "weight": 1
       },
       {
         "name": "music/game/shores",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/sweden",
@@ -954,7 +1036,8 @@
       {
         "name": "music/game/wending",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       }
     ]
   },
@@ -969,22 +1052,26 @@
       {
         "name": "music/game/ebb",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/eld_unknown",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/endless",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/floating_dream",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/key",
@@ -1004,7 +1091,8 @@
       {
         "name": "music/game/nightly",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/oxygene",
@@ -1014,12 +1102,14 @@
       {
         "name": "music/game/pokopoko",
         "stream": true,
-        "volume": 0.8
+        "volume": 0.8,
+        "weight": 1
       },
       {
         "name": "music/game/stand_tall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -1029,7 +1119,8 @@
       {
         "name": "music/game/wending",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/wet_hands",
@@ -1044,7 +1135,8 @@
       {
         "name": "music/game/bromeliad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -1064,7 +1156,8 @@
       {
         "name": "music/game/home",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/key",
@@ -1074,7 +1167,8 @@
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -1109,7 +1203,8 @@
       {
         "name": "music/game/an_ordinary_day",
         "stream": true,
-        "volume": 0.8
+        "volume": 0.8,
+        "weight": 1
       },
       {
         "name": "music/game/clark",
@@ -1119,22 +1214,26 @@
       {
         "name": "music/game/echo_in_the_wind",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/featherfall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/floating_dream",
         "stream": true,
-        "volume": 0.5
+        "volume": 0.5,
+        "weight": 1
       },
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/mice_on_venus",
@@ -1149,32 +1248,38 @@
       {
         "name": "music/game/one_more_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/os_piano",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/shores",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/swamp/aerie",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/swamp/firebugs",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/swamp/labyrinthine",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/sweden",
@@ -1199,12 +1304,14 @@
       {
         "name": "music/game/home",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -1214,7 +1321,8 @@
       {
         "name": "music/game/one_more_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -1234,7 +1342,8 @@
       {
         "name": "music/game/comforting_memories",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -1249,7 +1358,8 @@
       {
         "name": "music/game/floating_dream",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -1264,7 +1374,8 @@
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -1284,7 +1395,8 @@
       {
         "name": "music/game/one_more_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/oxygene",
@@ -1294,7 +1406,8 @@
       {
         "name": "music/game/shores",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -1304,17 +1417,20 @@
       {
         "name": "music/game/swamp/aerie",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/swamp/firebugs",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/swamp/labyrinthine",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/sweden",
@@ -1334,7 +1450,8 @@
       {
         "name": "music/game/an_ordinary_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -1349,22 +1466,26 @@
       {
         "name": "music/game/nightly",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/one_more_day",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/pokopoko",
         "stream": true,
-        "volume": 0.8
+        "volume": 0.8,
+        "weight": 1
       },
       {
         "name": "music/game/stand_tall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -1379,7 +1500,8 @@
       {
         "name": "music/game/bromeliad",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/danny",
@@ -1399,7 +1521,8 @@
       {
         "name": "music/game/home",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/key",
@@ -1409,7 +1532,8 @@
       {
         "name": "music/game/left_to_bloom",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/living_mice",
@@ -1454,12 +1578,14 @@
       {
         "name": "music/game/eld_unknown",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/endless",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/haggstrom",
@@ -1479,12 +1605,14 @@
       {
         "name": "music/game/nightly",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/stand_tall",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -1494,7 +1622,8 @@
       {
         "name": "music/game/wending",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/wet_hands",
@@ -1519,27 +1648,32 @@
       {
         "name": "music/game/deeper",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/ebb",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/eld_unknown",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/endless",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/infinite_amethyst",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/key",
@@ -1559,12 +1693,14 @@
       {
         "name": "music/game/pokopoko",
         "stream": true,
-        "volume": 0.8
+        "volume": 0.8,
+        "weight": 1
       },
       {
         "name": "music/game/shores",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       },
       {
         "name": "music/game/subwoofer_lullaby",
@@ -1574,7 +1710,8 @@
       {
         "name": "music/game/wending",
         "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "weight": 1
       }
     ]
   }

@@ -1,0 +1,6 @@
+{
+    "rpo.unbalancedMusic": "Unbalanced Music Configuration",
+
+    "rpo.unbalancedMusic.weight": "weight",
+        "rpo.unbalancedMusic.weight.tooltip": "Weight for C418 tracks"
+}

@@ -1,0 +1,6 @@
+{
+    "condition": "unbalancedMusic.weight.4",
+    "fallback": [
+        "assets/minecraft/sounds_5.json"
+    ]
+}
