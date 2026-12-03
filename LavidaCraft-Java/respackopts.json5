@@ -41,7 +41,6 @@
             zombies: true,
         },
         environmentCategory: {
-            endflash: true,
             moon: [
                 "enabled",
                 "enabledRound",

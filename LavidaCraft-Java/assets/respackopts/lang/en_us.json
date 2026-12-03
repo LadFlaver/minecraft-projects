@@ -93,9 +93,6 @@
             "rpo.lavidacraft.entitiesCategory.zombies.false": "\u00a7cDisabled",
 
     "rpo.lavidacraft.environmentCategory": "Environment Options",
-        "rpo.lavidacraft.environmentCategory.endflash": "Blurred End Flash",
-            "rpo.lavidacraft.environmentCategory.endflash.true": "\u00a7aEnabled",
-            "rpo.lavidacraft.environmentCategory.endflash.false": "\u00a7cDisabled",
         "rpo.lavidacraft.environmentCategory.moon": "Moon",
             "rpo.lavidacraft.environmentCategory.moon.enabled": "\u00a7aEnabled",
             "rpo.lavidacraft.environmentCategory.moon.enabledRound": "\u00a7bEnabled (Round)",
