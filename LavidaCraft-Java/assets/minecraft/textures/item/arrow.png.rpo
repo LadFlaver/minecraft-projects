@@ -1,0 +1,6 @@
+{
+    "condition": "!lavidacraft.itemsCategory.arrows",
+    "fallback": [
+        "assets/minecraft/textures/item/lavidacraft/arrow.png"
+    ]
+}

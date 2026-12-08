@@ -135,6 +135,10 @@
             "rpo.lavidacraft.guiCategory.shieldIcons.tooltip": "Shields show up as 2D sprites instead of 3D models",
 
     "rpo.lavidacraft.itemsCategory": "Item Options",
+        "rpo.lavidacraft.itemsCategory.arrows": "Arrows",
+            "rpo.lavidacraft.itemsCategory.arrows.true": "\u00a7aEnabled",
+            "rpo.lavidacraft.itemsCategory.arrows.false": "\u00a7cDisabled",
+            "rpo.lavidacraft.itemsCategory.arrows.tooltip": "Experimental. Disabled by default",
         "rpo.lavidacraft.itemsCategory.bonemeal": "Bonemeal",
             "rpo.lavidacraft.itemsCategory.bonemeal.true": "\u00a7aEnabled",
             "rpo.lavidacraft.itemsCategory.bonemeal.false": "\u00a7cDisabled",

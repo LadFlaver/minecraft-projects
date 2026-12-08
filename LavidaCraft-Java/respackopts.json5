@@ -62,6 +62,7 @@
             shieldIcons: true
         },
         itemsCategory: {
+            arrows: false,
             bonemeal: true,
             books: true,
             bottles: true,

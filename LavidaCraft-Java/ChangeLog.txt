@@ -1,10 +1,11 @@
-LavidaCraft 1.19 {
+LavidaCraft 1.19
 New Features:
  - Added bed icons (toggled by the existing beds option)
  - Added language files for AU, CA, and GB
  - Added dragon egg compatibility for my other pack Glowing Blocks Fix (it won't do anything unless you are using both packs)
  - Added custom item textures for comparators, levers, and repeaters
  - Added a simpler dragon egg model as an option
+ - Added an experimental option for arrows. Disabled by default since I'm not sure what I think yet
 Updates:
  - Updated the shelf mushroom item sprite
  - Updated the potted cactus model and texture
@@ -13,29 +14,10 @@ Updates:
  - Updated the bed models to improve their quality
  - Updated the Moon's textures to have higher contrast and saturation
  - Updated all enchant glint textures
+ - Updated bow textures
+ - Declares support for Minecraft 26.4
 Fixes:
  - Fixed an improperly named .rpo file
 Removed Features:
  - Everything related to the End flashes since it didn't work
-}
-
-LavidaCraft 1.18 {
-New Features:
- - Added custom bed models (no added textures for them to function)
- - Added pickaxe textures
- - Added custom banner and banner shield textures
- - Added support for Theone's Eating Animation Pack
-Updates:
- - Updated the bedrock texture
- - Updated the end crystal texture
- - Updated the cookie texture
- - Updated the minimum pack version as custom bed models aren't supported on versions older than 26.2
- - Stopped capitalizing things in the change log unecessarily (these aren't proper nouns)
-Fixes:
- - Fixed an issue with shields displaying incorrectly. This also updated the cases in which Shield Icons show
- - Fixed the fishing hook not showing up
- - Fixed the redstone torch model being incorrect on older (technically unsupported) Minecraft versions. It will now use the default torch model on those versions
-Technical Changes:
- - Moved the en_us.json to the respackopts directory
-}
 
