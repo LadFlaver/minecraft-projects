@@ -1,3 +1,11 @@
+LavidaCraft 1.19.1
+New Features:
+ - Added textures for tipped arrows and spectral arrows
+Updates:
+ - Updated the arrow texture slightly. No longer experimental
+Removed Features:
+ - ReadMe.txt as it was superfluous
+
 LavidaCraft 1.19
 New Features:
  - Added bed icons (toggled by the existing beds option)
